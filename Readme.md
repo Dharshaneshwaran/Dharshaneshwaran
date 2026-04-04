@@ -87,16 +87,11 @@ I enjoy turning bold ideas into **working systems** that move from concept to de
 
 ---
 
-# GitHub Analytics
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Dharshaneshwaran&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dharshaneshwaran&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-# Contribution Graph
-![](https://github-readme-activity-graph.vercel.app/graph?username=Dharshaneshwaran&theme=tokyo-night&hide_border=true)
+# GitHub Highlights
+- Building public projects across **AI, full-stack systems, automation, and robotics**
+- Sharing work that blends **software intelligence with hardware execution**
+- Exploring practical applications of **machine learning, product engineering, and smart systems**
+- Contributing to projects that move from **research ideas to usable products**
 
 ---
 

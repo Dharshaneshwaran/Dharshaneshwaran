@@ -95,6 +95,11 @@ I enjoy turning bold ideas into **working systems** that move from concept to de
 
 ---
 
+# Contribution Graph
+![](https://github-readme-activity-graph.vercel.app/graph?username=Dharshaneshwaran&theme=tokyo-night&hide_border=true)
+
+---
+
 # Collaboration
 I'm especially open to collaborating on:
 - AI products with real user value

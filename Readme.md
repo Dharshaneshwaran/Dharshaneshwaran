@@ -33,5 +33,9 @@ AI & Data Science student in Coimbatore, India. I build school and college softw
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dharshaneshwaran&theme=tokyo-night&hide_border=true" alt="Dharshaneshwaran's contribution graph">
+  <img src="https://streak-stats.demolab.com/?user=Dharshaneshwaran&theme=tokyonight&hide_border=true" alt="Dharshaneshwaran's GitHub streak" height="165">
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/7c3aed/Dharshaneshwaran" alt="Dharshaneshwaran's contribution chart" width="100%">
 </p>

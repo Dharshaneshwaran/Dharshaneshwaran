@@ -1,124 +1,56 @@
-<div align="center">
+# Hi, I'm Dharshaneshwaran
 
-# Dharshaneshwaran
-### Co-Founder @ Ruroxz | AI Systems Builder | Full Stack Innovator | Robotics Engineer
+I study AI & Data Science at SNS College of Engineering in Coimbatore. Most of my time goes into building things that run: school and college software, attendance systems, AI tools, and the odd ESP32 robot. I mostly write Python, TypeScript, Rust and Go. I'm most interested in security and AI systems.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=26&pause=1000&color=7C3AED&center=true&vCenter=true&width=950&lines=Co-Founder+of+Ruroxz;Building+AI+%2B+Software+%2B+Electronics;Creating+real-world+automation+systems;Venom+AI+%7C+ML+Builder+%7C+Smart+Platforms" />
+At the moment I'm a robotics teaching intern at SNS Academy, where I help students learn Python, Arduino and ESP32 and fix their projects when they break. From August to September 2026 I also worked as a software engineer at CHN Technologies. I connected ESSL biometric devices to the company's software, built an office attendance system on top of them, and secured the link between the devices and the server.
 
-</div>
+## Projects
 
----
+**[HyperMind](https://github.com/Krishneshwaran/Hypermind)** · Rust, Python, React, Kotlin, SwiftUI, Qdrant, MCP
+Team memory for AI coding tools. You save a reel, article or doc from your phone, and tools like OpenCode and Kiro look it up over MCP before they write code. It won 1st place at Niral Open, a 24-hour hackathon. I wrote 58 of the 75 commits: the Python worker that pulls text out of pages and transcribes videos, the React web app, and parts of the Rust API.
 
-# About Me
-I'm **Dharshaneshwaran**, **Co-Founder of Ruroxz**, building products where **AI, software, electronics, robotics, and automation** meet.
+**[HyperPod](https://github.com/Dharshaneshwaran/hyperpod)** · Go, Rust, React, CUDA, llama.cpp
+Runs Llama models that don't fit on one GPU by splitting them across laptops on the same network, based on how much free VRAM each one has. If a laptop drops out, the pipeline rebuilds in about 3 seconds and keeps serving.
 
-I enjoy turning bold ideas into **working systems** that move from concept to deployment, especially when they blend intelligent software with real-world hardware.
+**Venom** · ESP32, Python, computer vision, Ollama
+A four-wheel ESP32 robot with camera vision, voice control and AI Q&A. Our team of 7 built it for Vijay TV's PitchItOn 2025 and made the Top 10. I did the AI side: an assistant that runs on cloud LLMs or offline with Ollama, and a drone pipeline that finds one person from a single photo. The first designs didn't work, so I rebuilt the final robot in 9 to 10 days with fewer features so the demo would hold up.
 
-- Finalist in **Vijay TV Pitch It On Top - Top 10** for an innovation-driven startup concept
-- Focused on building **practical AI systems**, not just demos
-- Interested in products that connect **intelligence, automation, and execution**
+**[SNS Academy ERP](https://github.com/Dharshaneshwaran/SNS_schools)** · TypeScript, Node.js · [iOS app](https://github.com/Dharshaneshwaran/Erp_ios) in Swift
+School management for SNS Academy: timetables and substitutions, exam date sheets, attendance, homework, leave requests, and notifications for parents and teachers.
 
----
+**[College_ATM](https://github.com/Dharshaneshwaran/College_ATM)** · Rust (Axum, SQLx), React, PostgreSQL
+Per-period college attendance with On-Duty approvals. A student applies with a proof link, the mentor and then the HOD approve it, and those periods are marked OD automatically.
 
-# What I'm Building Now
-- **Venom AI** - a multilingual assistant with memory, voice workflows, and robotics integration
-- **ML Builder / ML Factory** - a prompt-driven no-code AutoML platform for faster model creation
-- **DeepSecure AI** - deepfake detection across image, video, and audio pipelines
-- **Ruroxz product systems** - platforms that combine AI, dashboards, APIs, and smart device interaction
+**[mapsns](https://github.com/Dharshaneshwaran/mapsns)** · Next.js
+A campus map with live GPS navigation to venues and building details.
 
----
+**[rurox](https://github.com/Dharshaneshwaran/rurox)** · NestJS, Next.js
+Substitute teacher management. When a teacher is absent, it suggests a substitute for each period by subject and current workload.
 
-# Core Projects
-## AI + Product Systems
-- **Venom AI** - multilingual AI assistant with personality, memory, voice, and robotics potential
-- **ML Builder / ML Factory** - no-code AI product for model building and workflow automation
-- **DeepSecure AI** - deepfake detection and trust-layer tooling
-- **Automotive Churn Risk Analytics Platform** - predictive insights for retention and business decisions
+**[QuBiT_Q](https://github.com/Dharshaneshwaran/QuBiT_Q)** · ESP32-CAM, Arduino, Electron, React
+A desk companion with an animated OLED face that reacts to my laptop's battery, CPU load and the weather. The desktop app talks to it over Bluetooth. The case is Sean Chang's [QBIT](https://github.com/SeanChangX/QBIT) design.
 
-## Smart Systems + Research
-- **Ruroxz Smart Timetable Assignment**
-- **AI Waste Segregation Robot**
-- **EV Battery Recycling Educational Prototype**
-- **ML-guided Organic Solar Cell Discovery**
-- **SIEM using Elastic Stack**
+Smaller ones: [Waste-Segregation](https://github.com/Dharshaneshwaran/Waste-Segregation) (a TensorFlow Lite model sorts waste from a webcam and an Arduino lights the matching LED), [ruroxz_chat](https://github.com/Dharshaneshwaran/ruroxz_chat) (real-time chat with web, mobile and backend), [GDN](https://github.com/Dharshaneshwaran/GDN) (fabric inward/outward tracking for Tiruppur, Next.js and NestJS) and [StockAnalyzer](https://github.com/Dharshaneshwaran/StockAnalyzer).
 
-## Enterprise Platforms
-- Next.js + FastAPI SaaS products
-- NestJS enterprise systems
-- Full-stack automation dashboards
-- ML APIs, worker pipelines, and background processing systems
-- Open-source tooling contributions
+## Hackathons
 
----
+- 1st place, Niral Open 24-hour hackathon, Sri Shakthi (2026)
+- 3rd place, Nehru Hackathon (2026)
+- Top 10, Vijay TV PitchItOn 2025, with a team of 7
+- I've placed in all four hackathons I've entered, two in school and two in college
 
-# What I Bring
-- Building end-to-end systems from idea, UI, API, and ML logic to device-level integration
-- Designing products that are both technically solid and commercially useful
-- Combining rapid prototyping with long-term platform thinking
-- Working across AI, backend systems, frontend experiences, and robotics workflows
+## What I use
 
----
+- **Languages:** Python, TypeScript, JavaScript, Rust, Go, SQL
+- **AI/ML:** PyTorch, TensorFlow, scikit-learn, Hugging Face, LangChain, OpenCV, NumPy, Pandas
+- **Web and backend:** React, Next.js, Node.js, Express, NestJS, FastAPI, Django, Tailwind, WebSockets
+- **Databases:** PostgreSQL, MySQL, MongoDB, Redis, SQLite, Qdrant
+- **Cloud and tools:** AWS, Azure, GCP, Cloudflare, Firebase, Vercel, Docker, GitHub Actions
+- **Hardware:** ESP32, Arduino, UART, SPI, I2C, MQTT, sensors
+- **3D and video:** Blender, Maya, Unreal Engine, Nuke, After Effects, Premiere Pro
 
-# Tech Arsenal
-### Languages
-![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python)
-![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript)
-![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript)
-![Java](https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk)
+![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=Dharshaneshwaran&theme=tokyo-night&hide_border=true)
 
-### Full Stack
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
-![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react)
-![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi)
-![NestJS](https://img.shields.io/badge/NestJS-000000?style=for-the-badge&logo=nestjs)
-![Supabase](https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase)
+## Contact
 
-### AI / ML
-![PyTorch](https://img.shields.io/badge/PyTorch-111827?style=for-the-badge&logo=pytorch)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-111827?style=for-the-badge&logo=tensorflow)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-111827?style=for-the-badge&logo=huggingface)
-![OpenCV](https://img.shields.io/badge/OpenCV-111827?style=for-the-badge&logo=opencv)
-
-### Robotics / IoT
-![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge)
-![Arduino](https://img.shields.io/badge/Arduino-000000?style=for-the-badge&logo=arduino)
-![ESP32-CAM](https://img.shields.io/badge/ESP32CAM-000000?style=for-the-badge)
-![Bluetooth](https://img.shields.io/badge/Bluetooth-000000?style=for-the-badge&logo=bluetooth)
-
----
-
-# GitHub Highlights
-- Building public projects across **AI, full-stack systems, automation, and robotics**
-- Sharing work that blends **software intelligence with hardware execution**
-- Exploring practical applications of **machine learning, product engineering, and smart systems**
-- Contributing to projects that move from **research ideas to usable products**
-
----
-
-# Contribution Graph
-![](https://github-readme-activity-graph.vercel.app/graph?username=Dharshaneshwaran&theme=tokyo-night&hide_border=true)
-
----
-
-# Collaboration
-I'm especially open to collaborating on:
-- AI products with real user value
-- Robotics + automation systems
-- SaaS platforms with ML-powered workflows
-- Research ideas that can be turned into practical tools
-
----
-
-# Connect
-- Brand: **Ruroxz**
-- Email: **dharshaneshwaran@ruroxz.in**
-- LinkedIn: **https://www.linkedin.com/in/dharshaneshwaran/**
-- Focus: **AI + Robotics + Product Systems**
-
----
-
-<div align="center">
-
-### *Co-building the future where AI, products, and electronics work together.*
-
-</div>
+Email me at dharshaneshwaran@gmail.com or find me on [LinkedIn](https://www.linkedin.com/in/dharshaneshwaran/).
